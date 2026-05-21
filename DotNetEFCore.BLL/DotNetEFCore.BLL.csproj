@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="../DotNetEFCore.DAL/DotNetEFCore.DAL.csproj" />
+    <ProjectReference Include="../DotNetEFCore.Models/DotNetEFCore.Models.csproj" />
+  </ItemGroup>
+
+</Project>

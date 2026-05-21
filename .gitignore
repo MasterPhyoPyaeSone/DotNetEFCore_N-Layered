@@ -1,0 +1,55 @@
+## ---------------------------------------------------------------------------
+## Standard .NET / C# .gitignore
+## ---------------------------------------------------------------------------
+
+## Build results (Compile လုပ်ထားသော ဖိုင်များကို ဖယ်ချန်ရန်)
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+## Visual Studio & Visual Studio Code (Editor Temp ဖိုင်များကို ဖယ်ချန်ရန်)
+.vs/
+*.user
+*.userosscache
+*.sln.docstates
+*.suo
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+## Mac/Linux (OS Temp ဖိုင်များ)
+.DS_Store
+Thumbs.db
+
+## Rider / ReSharper / JetBrains
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+.idea/
+
+## User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## Local Database Files (မိမိစက်ထဲတွင်သာ သုံးသော DB များ မပါသွားစေရန်)
+*.mdf
+*.ldf
+*.ndf
+*.sqlite
+*.db
+
+## Configuration (ကိုယ်ပိုင် Password များ ပါနိုင်သည့် ဖိုင်များ)
+appsettings.Development.json
+appsettings.Local.json
